@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\Homework_06_ue.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Homework_06_ue.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\Homework_06_ueEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\Homework_06_ue">
+      <UniqueIdentifier>{32573CE5-83F2-361B-9AFF-EC197014FFF1}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Homework_06_ue\Homework_06_ue.Build.cs">
+      <Filter>Source\Homework_06_ue</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Homework_06_ue.cpp">
+      <Filter>Source\Homework_06_ue</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Homework_06_ue.h">
+      <Filter>Source\Homework_06_ue</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Homework_06_ueCharacter.cpp">
+      <Filter>Source\Homework_06_ue</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Homework_06_ueCharacter.h">
+      <Filter>Source\Homework_06_ue</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Homework_06_ueGameMode.cpp">
+      <Filter>Source\Homework_06_ue</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Homework_06_ueGameMode.h">
+      <Filter>Source\Homework_06_ue</Filter>
+    </ClCompile>
+    <Filter Include="Source\Homework_06_ue\Private">
+      <UniqueIdentifier>{45AC063C-5D05-3044-9619-1C464A8924CC}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Private\MovingActorSpawner_01.cpp">
+      <Filter>Source\Homework_06_ue\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Private\MovingActorSpawner_02.cpp">
+      <Filter>Source\Homework_06_ue\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Private\MovingActor_01.cpp">
+      <Filter>Source\Homework_06_ue\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Private\MovingActor_02.cpp">
+      <Filter>Source\Homework_06_ue\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Private\MovingActor_03.cpp">
+      <Filter>Source\Homework_06_ue\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Private\MovingActor_04.cpp">
+      <Filter>Source\Homework_06_ue\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Private\SpawnActor_01.cpp">
+      <Filter>Source\Homework_06_ue\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\Homework_06_ue\Public">
+      <UniqueIdentifier>{63626DE9-D3D9-39FC-B8C9-2561703C6130}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Public\MovingActorSpawner_01.h">
+      <Filter>Source\Homework_06_ue\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Public\MovingActorSpawner_02.h">
+      <Filter>Source\Homework_06_ue\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Public\MovingActor_01.h">
+      <Filter>Source\Homework_06_ue\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Public\MovingActor_02.h">
+      <Filter>Source\Homework_06_ue\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Public\MovingActor_03.h">
+      <Filter>Source\Homework_06_ue\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Public\MovingActor_04.h">
+      <Filter>Source\Homework_06_ue\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Homework_06_ue\Public\SpawnActor_01.h">
+      <Filter>Source\Homework_06_ue\Public</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
